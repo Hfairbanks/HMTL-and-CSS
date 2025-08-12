@@ -1,0 +1,49 @@
+* {
+    background-color: rgb(184, 202, 183);
+}
+
+h1 {
+    color: rgb(19, 18, 18);
+}
+
+p {
+    padding: 10px;
+    text-align: center;
+    font-size: 20px;
+    font-family: Arial;
+}
+
+input {
+    background-color: white;
+    color: black;
+    width: 100px;
+    margin-left: 10px; 
+}
+
+table {
+    width: 100%; 
+}
+
+table, th, td {
+    border: 1px solid black;
+    border-collapse: collapse; 
+}
+
+
+ .image{
+    width: 300px; 
+    height: 500px;
+    background-image: url(.../img/Lennys_Realm_of_Wonders_theme_park.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+  .image:hover {
+    width: 300px; 
+    height: 500px;
+    background-image: url(.../img/Lennys_Realm_of_Wonders_theme_park.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+  }
